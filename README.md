@@ -99,6 +99,8 @@ At **[Mamute Tecnologia](https://www.mamutetecnologia.com)** I'm part of the pro
 
 **Building with AI** · LLM APIs called from server-side functions · chatbots that pair a local intent parser with AI · on-device computer vision in the browser (ONNX Runtime Web, WebGPU) · image models via Replicate and Hugging Face · speech recognition and synthesis
 
+**Creative AI** · Higgsfield for image generation, video and animation, used to produce the custom hero videos and graphics of the sites I build
+
 **AI-assisted development** · Claude Code for agentic coding in Dev Containers · MCP integrations (Supabase, Figma, Notion, Cloudflare, Context7) · reusable prompt and project-rule libraries
 
 ## Stack
