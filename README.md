@@ -1,77 +1,111 @@
-## Ricardo Gunther
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Ricardo Gunther, front-end developer and product builder from Passo Fundo, Brazil">
+</picture>
 
-Front-end developer and Computer Science student at Atitus Educação. I build web and mobile products with Next.js, React, TypeScript and Tailwind CSS — and I own the back-end side of what I ship, working with Node.js and PHP.
+<p align="center">
+  <a href="mailto:ricardobg2004@gmail.com"><img src="assets/badge-email.svg" height="28" alt="Email: ricardobg2004@gmail.com"></a>
+</p>
 
----
+I build web and mobile products with **React, Next.js, TypeScript and Tailwind CSS**, and I own the back-end side of what I ship with **Node.js, Supabase and PHP**. I care about how a product feels as much as how it works: interface, motion and the hero video are part of the job. Computer Science student at Atitus Educação, working on a product team at Mamute Tecnologia.
 
-### Stack
+## Projects
 
-**Front-end** · Next.js · React · TypeScript · Expo · Tailwind CSS · TanStack Query · Zustand
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/card-vesta.svg" width="100%" alt="VESTA, AI personal stylist">
 
-**Back-end** · Node.js · PHP (Laravel) · Python
+**VESTA** · private repo
 
-**Data** · PostgreSQL · Supabase · Prisma
+Knows your wardrobe and builds outfits only from what you own: add clothes from a photo or a link, get looks for the occasion and the weather, plan a compact suitcase and talk to the stylist by voice. Designed and built on my own.
 
-**Infra & quality** · Docker · Git · GitHub Actions · Netlify · Jest · Playwright · Zod · Winston
+<details>
+<summary><b>How it's built</b></summary>
+<ul>
+<li>React 19, TypeScript, Vite, Tailwind CSS v4, Zustand and Motion; installable PWA</li>
+<li>Supabase Auth, Postgres with RLS, private Storage and Edge Functions; AI runs only on the server</li>
+<li>On-device background removal with ONNX Runtime Web (WebGPU, WASM fallback)</li>
+<li>Vitest, Playwright and axe in CI on GitHub Actions; deploy on Cloudflare Workers</li>
+</ul>
+</details>
+</td>
+<td width="50%" valign="top">
+<a href="https://ranchofeito.com.br"><img src="assets/card-ranchofeito.svg" width="100%" alt="Rancho Feito, meal-planning startup"></a>
 
----
+**Rancho Feito** · [ranchofeito.com.br](https://ranchofeito.com.br)
 
-### Projects
+Startup where customers get a weekly meal plan and turn it into a shopping list or a ready-made box from a local market. I led the front-end; development is paused.
 
-#### [Rancho Feito](https://github.com/Ricardobgunther/ranchofeito) *(private, in development)* · [ranchofeito.com.br](https://ranchofeito.com.br)
+<details>
+<summary><b>How it's built</b></summary>
+<ul>
+<li>Next.js 16 (App Router), React 19, strict TypeScript and Tailwind CSS v4 with brand tokens</li>
+<li>TanStack Query, Zustand and Zod; in-browser mock back-end so every flow ran before the API shipped</li>
+<li>Customer, market and admin areas, voice onboarding, PWA and LGPD tools</li>
+<li>Playwright end-to-end tests with axe checks; lint, typecheck and build in CI</li>
+</ul>
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/card-andressa.svg" width="100%" alt="Andressa Dalcin, nutritionist landing page">
 
-Meal-planning startup: customers describe their routine, get a weekly meal plan, and turn it into a shopping list or a ready-made box ordered from a local market. I lead the front-end; the back-end is built by another developer, aligned through a shared API contract.
+**Andressa Dalcin** · client landing page
 
-- Mobile-first web app in Next.js 16 (App Router), React 19, TypeScript (strict) and Tailwind CSS v4 with brand tokens
-- Server state with TanStack Query, local state with Zustand, validation with Zod
-- In-browser mock back-end, switchable per area, so every flow runs end to end before the API ships
-- Three areas: customer (adaptive onboarding with voice answers, weekly plan, recipes, shopping list, boxes and orders), market (orders, substitutions, catalog with CSV import) and admin
-- In-app notifications, installable PWA and LGPD tools (data export and account deletion)
-- End-to-end tests with Playwright and axe accessibility checks; lint, typecheck and build in CI on GitHub Actions
+Mobile-first page for a nutritionist in Passo Fundo, built to turn visits into WhatsApp bookings.
 
-#### [Andressa Dalcin — Nutritionist Landing Page](https://github.com/Ricardobgunther/andressa-dalcin) *(private)*
+<details>
+<summary><b>How it's built</b></summary>
+<ul>
+<li>Plain HTML, CSS and JS with no framework, for fast loads on mobile</li>
+<li>Dependency-free Python build that generates the SEO head, JSON-LD, sitemap and robots</li>
+<li>Local SEO matching the Google Business Profile; WebP, lazy loading and short ffmpeg video previews</li>
+<li>Continuous deploy on Netlify</li>
+</ul>
+</details>
+</td>
+<td width="50%" valign="top">
+<img src="assets/card-jonara.svg" width="100%" alt="Jonara Calderan, photographer portfolio site">
 
-Conversion-focused, mobile-first landing page for a nutritionist in Passo Fundo, designed to turn visits into WhatsApp bookings.
+**Jonara Calderan** · client site
 
-- Plain static HTML, CSS and JS with no framework, for fast loads on mobile
-- Dependency-free Python build script that generates the SEO head, JSON-LD (MedicalBusiness, Person, FAQPage, VideoObject), sitemap, robots and 404
-- Local SEO: NAP matching the Google Business Profile, Open Graph image and preview mode with `noindex`
-- Optimized media: WebP images, lazy loading, self-hosted fonts and short video previews encoded with ffmpeg
-- Continuous deploy on Netlify, with content kept within the nutrition council's advertising rules
+Marketing site for a photographer and advertiser, with the portfolio fed straight from Behance.
 
-#### [Jonara Calderan — Landing Page](https://github.com/Ricardobgunther/jonarapage) *(private)*
+<details>
+<summary><b>How it's built</b></summary>
+<ul>
+<li>Next.js 14 (App Router), TypeScript and Tailwind CSS</li>
+<li>Behance RSS feed with a 1h cache and a fallback when the source is down</li>
+<li>Contact form with Zod, Supabase with RLS, honeypot, rate limiting and Resend emails</li>
+<li>Full SEO, AAA accessibility and optimized Core Web Vitals</li>
+</ul>
+</details>
+</td>
+</tr>
+</table>
 
-Marketing site for a photographer and advertiser, built with Next.js 14 (App Router), TypeScript and Tailwind CSS.
+## Team work
 
-- Portfolio fed automatically from Behance via RSS, with a 1h cache and a fallback when the source goes down
-- Contact form validated end to end with Zod, persisted to Supabase with RLS, honeypot and rate limiting
-- Transactional emails through Resend (notification and auto-reply), without blocking the request on failure
-- Full SEO (Open Graph, JSON-LD, sitemap), AAA accessibility and optimized Core Web Vitals
+<a href="https://quadrasystem.com.br"><img src="assets/card-zapagenda.svg" width="100%" alt="ZapAgenda, scheduling and management SaaS shipped as Quadra System and WashSystem"></a>
 
-#### [meridian](https://github.com/Ricardobgunther/meridian)
+At **[Mamute Tecnologia](https://www.mamutetecnologia.com)** I'm part of the product team behind **ZapAgenda**, a scheduling and management SaaS for local businesses, contributing to the company's private repositories. I also built the company website.
 
-Multi-tenant SaaS application in Laravel and TypeScript.
+- **[Quadra System](https://quadrasystem.com.br)** · in production: sports courts, with online booking and payment in advance. Already in use by real venues.
+- **WashSystem** · in development: car washes and auto detailing, with online booking, a WhatsApp assistant and a daily financial overview.
 
-- Authentication, email invites, organization management and dashboard
-- Automated tests and CI set up with GitHub Actions
+## AI
 
----
+**Building with AI** · LLM APIs called from server-side functions · chatbots that pair a local intent parser with AI · on-device computer vision in the browser (ONNX Runtime Web, WebGPU) · image models via Replicate and Hugging Face · speech recognition and synthesis
 
-### Experience
+**AI-assisted development** · Claude Code for agentic coding in Dev Containers · MCP integrations (Supabase, Figma, Notion, Cloudflare, Context7) · reusable prompt and project-rule libraries
 
-#### ZapAgenda — WhatsApp-based scheduling SaaS
+## Stack
 
-- Support and scheduling chatbot integrated with the Evolution API
-- Mobile app built with Expo, real-time communication over WebSockets
-- Back-end in Node.js and TypeScript, with Prisma on PostgreSQL hosted on Supabase
-- Push notifications with OneSignal and access protection through Cloudflare
-- Validation with Zod and Joi, structured logging with Winston and testing with Jest
-- Containerized environments with Docker
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Stack: React, Next.js, TypeScript, JavaScript, Vite, Tailwind CSS, shadcn/ui, Expo, Three.js, Node.js, PHP, Laravel, Python, Supabase, PostgreSQL, Prisma, Docker, Git, GitHub Actions, Cloudflare, Netlify, Vitest, Jest, Zod, Claude, Hugging Face, ONNX, Replicate, WebGPU">
+</picture>
 
----
-
-### Contact
-
-**Email** · ricardobg2004@gmail.com
-
-**GitHub** · [@Ricardobgunther](https://github.com/Ricardobgunther)
+Also: Motion, TanStack Query, Zustand, Playwright, WebSockets, push notifications, WhatsApp chatbots, payment gateways and card terminals.
